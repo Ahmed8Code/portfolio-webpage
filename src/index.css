@@ -1,0 +1,61 @@
+@import "tailwindcss";
+
+::selection{
+  background-color: #B4D5FE;
+  color: #000;
+}
+
+
+/* Custom Animation */
+
+@keyframes fade-In {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+
+@keyframes fade-In-up {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+
+@keyframes float {
+  0%,
+  100%
+  {
+    transform: translateY(0);
+  }
+
+  50%{
+    transform: translateY(-20px);
+  }
+}
+
+.animate-fade-in{
+  animation: fade-In 0.8s ease-in;
+}
+
+.animate-fade-in-up{
+  animation: fade-In-up 0.8s ease-in;
+}
+
+.animate-float{
+  animation: float 3s ease-in-out infinite;
+}
+
+
